@@ -76,3 +76,7 @@ Cannot find module 'tools/sum' from 'src/features/orderbook/helpers.js'
 ```
 
 Furthermore, not adding new packages meant a lack of proper SVG parsing so I added an inline SVG in `Header`
+
+## Licence
+
+MIT. See [LICENSE](LICENSE).
